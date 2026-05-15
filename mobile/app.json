@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "mobile",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "tmdbApiKey": "YOUR_TMDB_API_KEY",
+      "rawgApiKey": "YOUR_RAWG_API_KEY",
+      "openaiApiKey": "YOUR_OPENAI_API_KEY",
+      "youtubeApiKey": "YOUR_YOUTUBE_API_KEY",
+      "firebaseApiKey": "YOUR_FIREBASE_API_KEY",
+      "firebaseAuthDomain": "cinexa-e2a15.firebaseapp.com",
+      "firebaseProjectId": "cinexa-e2a15",
+      "firebaseStorageBucket": "cinexa-e2a15.firebasestorage.app",
+      "firebaseMessagingSenderId": "839580652049",
+      "firebaseAppId": "1:839580652049:web:f86d211f76cebcf58257b0"
+    }
+  }
+}
+
